@@ -6,7 +6,7 @@ $fuente2:SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier Ne
 body{
     background-color: $CNSL_bgColor;
     color: $CNSL_fontColor;
-    height: 100dvh;
+    height: 100%;
 }
 main {
     display: flex;
